@@ -27,7 +27,3 @@ Repository dedicated to my journey learning **C# and .NET**, containing exercise
 ## 🎯 Goal
 
 Improve my programming skills and build a strong foundation in backend development using C# and the .NET ecosystem.
-
----
-
-Made by Gustavo Andrade
