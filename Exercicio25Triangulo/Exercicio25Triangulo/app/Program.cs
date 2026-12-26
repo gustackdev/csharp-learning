@@ -1,6 +1,7 @@
 ﻿using System;
+using Exercicio25Triangulo.model;
 
-namespace Exercicio25Triangulo.App
+namespace Exercicio25Triangulo.app
 {
     public class Program
     {

@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace Exercicio25Triangulo.Model
+namespace Exercicio25Triangulo.model
 {
     public class Triangulo
     {
